@@ -1,0 +1,34 @@
+
+.navbar-link{
+    border-bottom: 2px solid #ccc;
+    gap:500px;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height:60px;
+  line-height:normal;
+    background-color: #f8f9fa;
+    width:100%;
+}
+ .navbar-link div{
+  display:flex;
+  gap:50px;
+  ul{
+    display:flex;
+    gap:50px;
+  }
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto; /* pushes it to the right end */
+}
+/* shop.jsx */
+.Shop-link{
+  text-align: center;
+  gap:30px;
+
+}
